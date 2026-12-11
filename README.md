@@ -346,3 +346,4 @@ Replace the placeholder remote with your repository URL. The project `.gitignore
 
 This source bundle is prepared for local integration, but credentials and local services must be configured on the machine used for demonstration. Install MariaDB and Java/Maven, run the SQL scripts, register two verified Google accounts, create the Google OAuth client, set environment variables, turn Preview Mode off, run all tests/builds, and capture final live screenshots / HTTP responses after integration. Do not represent Preview Mode as proof of backend authentication or database persistence.
 # ESD-mini-project
+# ESD-mini-project
